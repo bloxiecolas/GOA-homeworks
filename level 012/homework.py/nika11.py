@@ -5,4 +5,3 @@ class2 = int (input("how many teachers"))
 print (class1+class2)
 
 
-#git commit -m “commit”

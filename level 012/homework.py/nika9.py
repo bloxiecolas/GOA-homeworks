@@ -3,7 +3,7 @@
 # - რამდენი თანხა დარჩება შეძენის შემდეგ.
 
 
-balance = 120
+balance = int (input ("whats your balance"))
 book = int (input ("whats the book price"))
 print ("you have"+balance-book+"balance left")
 
